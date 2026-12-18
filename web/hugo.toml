@@ -38,7 +38,7 @@ theme = 'papermod'
     pageRef = '/posts'
     weight = 20
   [[menus.main]]
-    name = 'Reads'
+    name = '📖 Reads'
     pageRef = '/reads'
     weight = 30
 
