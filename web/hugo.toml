@@ -6,6 +6,7 @@ theme = 'papermod'
   defaultTheme = "auto"
   ShowCodeCopyButtons = true
   subtitle = "Andriy Savin's tech blog"
+  description = "Andriy Savin's tech blog"
   
   # Add author meta tag, can appear in posts as well.
   author = 'Andriy Savin'
